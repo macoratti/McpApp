@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "NotasMcp": {
+      "type": "stdio",
+      "command": "dotnet",
+      "args": [
+        "run",
+        "--project",
+        "D:\\net10\\csharp\\mcpapp\\McpApp"
+      ]
+    }
+  }
+}
